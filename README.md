@@ -100,7 +100,8 @@ npm install
 ```bash
 # Clone the repository
 git clone https://github.com/Madhukar2006/HealthConnect.git
-cd HealthConnect
+# The app source lives in the healthconnect/ subfolder
+cd HealthConnect/healthconnect
 
 # Install dependencies
 npm install
